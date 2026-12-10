@@ -1,6 +1,6 @@
 name: Site
 
-# Builds the portfolio site from the repository's Markdown, tests it, and publishes it from main.
+# The portfolio moved. Publishes one redirect page for each old address.
 on:
   pull_request:
   push:
@@ -18,17 +18,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: site/package-lock.json
-      - name: Install
-        run: npm ci --omit=dev
-        working-directory: site
-      - name: Test the build
-        run: npm test
-        working-directory: site
-      - name: Build the site (fails if any link or anchor does not resolve)
-        run: npm run build
-        working-directory: site
+      - name: Test the redirects
+        run: node --test site/redirects.test.mjs
+      - name: Write the redirect pages
+        run: node site/redirects.mjs
       - name: Set up Pages
         if: github.ref == 'refs/heads/main'
         uses: actions/configure-pages@v5
