@@ -6,7 +6,7 @@
 //   - a course folder (NN-section/course-name/) is not linked from the front README;
 //   - a top-level folder is neither a numbered section (NN-name), docs, site nor .github (a course placed elsewhere would escape the check).
 // Written style: headings are in title case, and the phrase "plain English" is not used anywhere.
-// Web links are not checked here: third-party sites block bots and would make the build flaky. The site's own tests check the README's links into the live site.
+// Web links are not checked here: third-party sites block bots and would make the build flaky. site/redirects.test.mjs checks the README's links into the new site.
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
