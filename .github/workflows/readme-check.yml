@@ -17,6 +17,8 @@ jobs:
         with:
           node-version: 22
       - name: Test the check
-        run: node --test .github/scripts/check-readme.test.mjs
+        run: node --test .github/scripts/check-readme.test.mjs .github/scripts/check-lab-guides.test.mjs
       - name: Front README links every course and every link resolves
         run: node .github/scripts/check-readme.mjs
+      - name: Every lab guide has its card and every part
+        run: node .github/scripts/check-lab-guides.mjs

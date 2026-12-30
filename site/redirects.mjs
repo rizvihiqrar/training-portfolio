@@ -24,6 +24,11 @@ export const MAP = {
   '04-technical-enablement/jira-workflow-guide/index.html': '/training/jira-workflow-guide/',
   '04-technical-enablement/jira-workflow-guide/full/jira-workflow-guide-full.html': '/training/jira-workflow-guide/full/',
   '04-technical-enablement/jira-workflow-guide/quiz.html': '/training/jira-workflow-guide/quiz/',
+  'docs/templates/lab-guide-template.html': '/#training',
+  '05-help-desk-labs/index.html': '/#training',
+  '05-help-desk-labs/active-directory-lab/index.html': '/#training',
+  '05-help-desk-labs/small-office-network-lab/index.html': '/#training',
+  '05-help-desk-labs/ticketing-lab/index.html': '/#training',
   '404.html': '/#training',
 };
 
