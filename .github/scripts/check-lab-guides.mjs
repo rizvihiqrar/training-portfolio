@@ -33,7 +33,7 @@ export function parseCard(markdown) {
 /** Text under each H2 heading, by heading. */
 export function sections(markdown) {
   const out = {};
-  const parts = strip(markdown).split(/^## /m).slice(1);
+  const parts = strip(markdown).replace(/^(```|~~~)[\s\S]*?^\1/gm, (b) => b.replace(/^## /gm, '#  ')).split(/^## /m).slice(1);
   for (const part of parts) {
     const nl = part.indexOf('\n');
     out[part.slice(0, nl).trim()] = part.slice(nl + 1).trim();

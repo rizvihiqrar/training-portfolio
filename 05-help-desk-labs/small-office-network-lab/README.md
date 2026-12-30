@@ -54,7 +54,7 @@ end
 
 3. On `SRV1`, open Config, then FastEthernet0, and set the address `192.168.20.10`, mask `255.255.255.0`, gateway `192.168.20.1`, DNS server `192.168.20.10`.
 4. On `SRV1`, open Services, then DNS. Turn it on and add one record: name `files.larkfield.test`, type A, address `192.168.20.10`.
-5. Still on `SRV1`, open Services, then DHCP. Turn it on only if you want it here; for this lab add a pool on the router instead:
+5. Leave the DHCP service on `SRV1` switched off. Add the pool on the router instead:
 
 ```text
 configure terminal

@@ -64,13 +64,14 @@ An organizational unit (OU) is a folder in the list. Groups say who gets access 
 
 Do each one on the server, then prove it from the PC.
 
+Do this before the second ticket: a new domain has no lockout limit, so without it Mei is never locked out. Set it first: open Group Policy Management, edit Default Domain Policy, then Computer Configuration, Policies, Windows Settings, Security Settings, Account Policies, Account Lockout Policy, and set the threshold to 5 invalid attempts. On the PC run `gpupdate /force`.
+
 | Mock ticket | What to do |
 |---|---|
 | Tom forgot his password | Right-click Tom Alder, choose Reset Password, set a temporary one and tick User must change password at next logon. Sign in as Tom on the PC to prove it. |
 | Mei is locked out | Sign in to the PC as `mchen` with a wrong password five times. Back on the server open Mei's account, Account tab, and tick Unlock account. Verify she can sign in. |
 | Sam moved from Sales to Finance | Open Sam's Member Of tab, remove `Sales`, add `Finance`. Run `gpresult /r` on the PC after Sam signs in again and read the group list. |
 
-By default the lockout limit is not set in a new domain. To make the second ticket work, open Group Policy Management, edit Default Domain Policy, then Computer Configuration, Policies, Windows Settings, Security Settings, Account Policies, Account Lockout Policy, and set the threshold to 5 invalid attempts. On the PC run `gpupdate /force`.
 
 ### Part 5: Push a Group Policy
 

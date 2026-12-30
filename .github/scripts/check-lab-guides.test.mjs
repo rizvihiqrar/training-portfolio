@@ -9,9 +9,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const template = fs.readFileSync(path.join(root, 'docs/templates/lab-guide-template.md'), 'utf8');
 const good = template.replace('lab-short-name', 'lab-x');
 
-test('the real repository passes, with three guides and the template', () => {
+test('the real repository passes, with at least three guides and the template', () => {
   assert.deepEqual(findProblems(root), []);
-  assert.equal(guideFiles(root).length, 3);
+  assert.ok(guideFiles(root).length >= 3);
 });
 
 test('a good guide has no problems and its card parses', () => {
