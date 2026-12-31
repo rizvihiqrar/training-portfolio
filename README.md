@@ -10,3 +10,4 @@
 | [**Active Directory Home Lab**](05-help-desk-labs/active-directory-lab/README.md) | [Source](05-help-desk-labs/active-directory-lab/README.md) |
 | [**Small-Office Network Lab**](05-help-desk-labs/small-office-network-lab/README.md) | [Source](05-help-desk-labs/small-office-network-lab/README.md) |
 | [**Help Desk Ticketing Lab**](05-help-desk-labs/ticketing-lab/README.md) | [Source](05-help-desk-labs/ticketing-lab/README.md) |
+| [**DNS and DHCP Checks Lab**](05-help-desk-labs/dns-dhcp-checks-lab/README.md) | [Source](05-help-desk-labs/dns-dhcp-checks-lab/README.md) |
