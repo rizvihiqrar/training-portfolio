@@ -29,6 +29,7 @@ export const MAP = {
   '05-help-desk-labs/active-directory-lab/index.html': '/#training',
   '05-help-desk-labs/small-office-network-lab/index.html': '/#training',
   '05-help-desk-labs/ticketing-lab/index.html': '/#training',
+  '05-help-desk-labs/dns-dhcp-checks-lab/index.html': '/#training',
   '404.html': '/#training',
 };
 
