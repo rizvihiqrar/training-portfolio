@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" role="img" aria-labelledby="t d">
+  <title id="t">Help Desk Labs</title>
+  <desc id="d">Four home-lab guides for people starting on a help desk: directory accounts, a small network, a ticketing system, and DNS and DHCP checks.</desc>
+  <rect width="1280" height="240" rx="12" fill="#0f172a"/>
+  <rect x="0" y="228" width="1280" height="12" fill="#7c3aed"/>
+  <g fill="none" stroke="#a78bfa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 128v-22a48 48 0 0 1 96 0v22"/>
+    <rect x="80" y="124" width="24" height="42" rx="9"/>
+    <rect x="176" y="124" width="24" height="42" rx="9"/>
+    <path d="M188 166c0 16-16 24-40 24h-12"/>
+  </g>
+  <text x="260" y="112" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f8fafc">Help Desk Labs</text>
+  <text x="262" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#cbd5e1">Four home labs on free tools and mock data, 16 hours in all.</text>
+</svg>
